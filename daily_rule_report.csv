@@ -1,26 +1,26 @@
 Ticker,Date,Close,Volume,SMA20,SMA50,SMA200,RSI14,ATR14,Score,FinalGrade,Status,CleanTrend,ClearSR,VolumeConfirmation,NotChasing,RR_1_to_2_Feasible,NewsRisk,VolumeRatio,DistanceFromSMA20Pct,RR_Estimate,Notes
-ABBV,2026-12-11,290.78,4998112,290.31,286.55,,55.51,6.24,73,B,Review,Clean,Clear,Neutral,Low,Fail,Manual,0.88,0.16,1.12,Volume not strong; Poor estimated R:R
-BRK.B,2026-12-11,560.72,4713334,576.43,555.7,,41.16,8.18,68,C,Reject,Mixed,Check,Neutral,Low,Pass,Manual,1.05,-2.72,31.92,Trend not fully clean; Near 20-day range edge; Volume not strong
-WMT,2026-12-11,124.17,19401602,127.81,122.35,,39.2,2.63,68,C,Reject,Mixed,Check,Neutral,Low,Pass,Manual,0.82,-2.85,10.02,Trend not fully clean; Near 20-day range edge; Volume not strong
-COST,2026-12-11,1048.88,2459350,1091.16,1036.79,,29.7,18.67,68,C,Reject,Mixed,Check,Neutral,Low,Pass,Manual,0.97,-3.88,86.46,Trend not fully clean; Near 20-day range edge; Volume not strong
-LLY,2026-12-11,1374.86,2899178,1396.52,1333.19,,55.56,37.88,68,C,Reject,Mixed,Check,Neutral,Low,Pass,Manual,0.97,-1.55,3.01,Trend not fully clean; Near 20-day range edge; Volume not strong
-XOM,2026-12-11,152.54,18735575,161.48,168.73,,34.64,3.34,65,C,Reject,Weak,Check,Confirm,Low,Pass,Manual,1.36,-5.54,68.46,Trend not clean; Near 20-day range edge
-CVX,2026-12-11,198.47,10978541,211.18,216.25,,33.87,4.38,65,C,Reject,Weak,Check,Confirm,Low,Pass,Manual,1.38,-6.02,55.28,Trend not clean; Near 20-day range edge
-BAC,2026-12-11,45.33,52630736,47.98,50.1,,35.63,1.08,65,C,Reject,Weak,Check,Confirm,Low,Pass,Manual,1.31,-5.53,18.93,Trend not clean; Near 20-day range edge
-MA,2026-12-11,661.33,3301579,657.98,635.04,,69.91,12.82,63,C,Reject,Clean,Clear,Neutral,Borderline,Fail,Manual,1.18,0.51,0.56,Volume not strong; Slightly extended; Poor estimated R:R
-MSFT,2026-12-11,439.91,26952546,482.09,511.04,,32.79,15.64,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.98,-8.75,20.92,Trend not clean; Near 20-day range edge; Volume not strong
-GOOGL,2026-12-11,268.85,44913763,282.44,305.07,,52.01,10.37,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.2,-4.81,5.33,Trend not clean; Near 20-day range edge; Volume not strong
-JPM,2026-12-11,302.9,7988275,319.9,329.98,,40.72,7.27,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.09,-5.31,23.11,Trend not clean; Near 20-day range edge; Volume not strong
-JNJ,2026-12-11,258.48,7927660,270.41,267.37,,35.65,6.02,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.97,-4.41,17.85,Trend not clean; Near 20-day range edge; Volume not strong
-AAPL,2026-12-11,338.65,41328814,350.36,345.97,,46.26,7.04,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.98,-3.34,44.36,Trend not clean; Near 20-day range edge; Volume not strong
-NVDA,2026-12-11,127.53,273731713,145.71,184.84,,50.98,11.29,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.8,-12.47,12.05,Trend not clean; Near 20-day range edge; Volume not strong
-ORCL,2026-12-11,97.18,29809442,106.83,121.34,,46.22,6.56,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.98,-9.03,6.28,Trend not clean; Near 20-day range edge; Volume not strong
-CAT,2026-12-11,530.0,3491505,561.72,645.84,,55.01,23.39,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.01,-5.65,3.74,Trend not clean; Near 20-day range edge; Volume not strong
-LRCX,2026-12-11,182.15,12369577,198.63,237.38,,49.59,14.78,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.94,-8.3,4.86,Trend not clean; Near 20-day range edge; Volume not strong
-AMZN,2026-12-11,252.39,36233623,256.6,256.49,,54.46,8.53,53,C,Reject,Weak,Clear,Neutral,Low,Fail,Manual,0.85,-1.64,1.32,Trend not clean; Volume not strong; Poor estimated R:R
-V,2026-12-11,429.4,5951410,424.36,411.78,,71.88,8.23,53,C,Reject,Clean,Clear,Neutral,High,Fail,Manual,0.93,1.19,0.42,Volume not strong; Chasing risk; Poor estimated R:R
-AVGO,2026-12-11,350.8,59666364,326.74,334.6,,66.28,18.28,50,C,Reject,Mixed,Check,Confirm,Borderline,Fail,Manual,1.85,7.36,0.25,Trend not fully clean; Near 20-day range edge; Slightly extended; Poor estimated R:R
-AMD,2026-12-11,420.28,24161453,454.34,511.69,,49.33,34.02,50,C,Reject,Weak,Check,Weak,Low,Pass,Manual,0.66,-7.5,3.02,Trend not clean; Near 20-day range edge; Weak volume
-META,2026-12-11,687.34,22297686,628.33,654.5,,80.24,27.23,40,D,Reject,Mixed,Check,Confirm,High,Fail,Manual,1.46,9.39,0.01,Trend not fully clean; Near 20-day range edge; Chasing risk; Poor estimated R:R
-NFLX,2026-12-11,61.89,60843906,59.79,63.8,,70.87,2.0,40,D,Reject,Weak,Clear,Confirm,High,Fail,Manual,1.58,3.52,0.39,Trend not clean; Chasing risk; Poor estimated R:R
-CSCO,2026-12-11,117.58,26824247,102.57,105.61,,82.06,4.74,33,D,Reject,Mixed,Check,Neutral,High,Fail,Manual,1.07,14.63,0.13,Trend not fully clean; Near 20-day range edge; Volume not strong; Chasing risk; Poor estimated R:R
+ABBV,2026-12-14,286.58,7548613,289.89,287.02,,47.85,6.16,75,B,Review,Weak,Clear,Confirm,Low,Pass,Manual,1.28,-1.14,2.45,Trend not clean
+V,2026-12-14,428.69,8191128,424.51,413.14,,67.2,7.81,70,B,Review,Clean,Clear,Confirm,Borderline,Fail,Manual,1.24,0.98,0.46,Slightly extended; Poor estimated R:R
+BRK.B,2026-12-14,561.38,4085338,574.85,556.87,,39.19,7.93,68,C,Reject,Mixed,Check,Neutral,Low,Pass,Manual,0.92,-2.34,19.57,Trend not fully clean; Near 20-day range edge; Volume not strong
+LLY,2026-12-14,1363.35,3212553,1392.52,1337.6,,49.74,36.7,68,C,Reject,Mixed,Check,Neutral,Low,Pass,Manual,1.05,-2.09,5.11,Trend not fully clean; Near 20-day range edge; Volume not strong
+JPM,2026-12-14,294.09,13994469,317.3,329.21,,24.23,7.32,65,C,Reject,Weak,Check,Confirm,Low,Pass,Manual,1.79,-7.31,42.63,Trend not clean; Near 20-day range edge
+BAC,2026-12-14,44.26,59568888,47.65,49.91,,17.23,1.07,65,C,Reject,Weak,Check,Confirm,Low,Pass,Manual,1.42,-7.11,110.67,Trend not clean; Near 20-day range edge
+ORCL,2026-12-14,98.6,69105148,105.49,120.47,,32.04,5.76,65,C,Reject,Weak,Check,Confirm,Low,Pass,Manual,2.1,-6.53,3.88,Trend not clean; Near 20-day range edge
+MA,2026-12-14,656.65,2615623,657.75,637.13,,62.52,12.48,63,C,Reject,Mixed,Clear,Neutral,Low,Fail,Manual,0.93,-0.17,0.78,Trend not fully clean; Volume not strong; Poor estimated R:R
+NFLX,2026-12-14,59.41,47032477,59.65,63.65,,54.86,2.11,60,C,Reject,Weak,Clear,Confirm,Low,Fail,Manual,1.2,-0.4,1.25,Trend not clean; Poor estimated R:R
+MSFT,2026-12-14,428.19,27139949,477.31,509.25,,25.88,14.96,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.98,-10.29,415.67,Trend not clean; Near 20-day range edge; Volume not strong
+GOOGL,2026-12-14,266.59,33533636,280.98,303.53,,39.54,9.57,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.89,-5.12,7.76,Trend not clean; Near 20-day range edge; Volume not strong
+XOM,2026-12-14,151.23,12627717,160.51,168.47,,37.38,3.31,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.91,-5.78,37.29,Trend not clean; Near 20-day range edge; Volume not strong
+CVX,2026-12-14,196.88,8435072,210.03,216.05,,34.55,4.37,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.05,-6.26,59.36,Trend not clean; Near 20-day range edge; Volume not strong
+JNJ,2026-12-14,259.54,8806107,269.1,267.44,,37.61,6.27,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.06,-3.55,5.1,Trend not clean; Near 20-day range edge; Volume not strong
+AAPL,2026-12-14,332.67,46800344,349.18,345.95,,34.13,6.98,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.1,-4.73,19.3,Trend not clean; Near 20-day range edge; Volume not strong
+WMT,2026-12-14,122.6,20190189,127.53,122.72,,29.99,2.54,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.85,-3.87,17.95,Trend not clean; Near 20-day range edge; Volume not strong
+CAT,2026-12-14,532.2,2821293,558.32,639.58,,45.39,20.97,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.81,-4.68,3.01,Trend not clean; Near 20-day range edge; Volume not strong
+COST,2026-12-14,1036.56,2877711,1087.68,1039.11,,27.98,18.81,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,1.11,-4.7,15.67,Trend not clean; Near 20-day range edge; Volume not strong
+LRCX,2026-12-14,174.49,11437756,196.06,233.92,,34.96,13.1,58,C,Reject,Weak,Check,Neutral,Low,Pass,Manual,0.87,-11.0,16.04,Trend not clean; Near 20-day range edge; Volume not strong
+AMZN,2026-12-14,253.28,38399694,255.93,256.53,,48.08,7.82,53,C,Reject,Weak,Clear,Neutral,Low,Fail,Manual,0.89,-1.04,1.2,Trend not clean; Volume not strong; Poor estimated R:R
+META,2026-12-14,659.14,16390645,629.21,653.12,,65.34,26.79,53,C,Reject,Mixed,Clear,Neutral,Borderline,Fail,Manual,1.07,4.76,0.33,Trend not fully clean; Volume not strong; Slightly extended; Poor estimated R:R
+NVDA,2026-12-14,123.62,213387707,143.74,182.63,,18.62,8.44,50,C,Reject,Weak,Check,Weak,Low,Pass,Manual,0.64,-14.0,598.5,Trend not clean; Near 20-day range edge; Weak volume
+AMD,2026-12-14,408.5,22604141,448.06,507.18,,42.22,32.44,50,C,Reject,Weak,Check,Weak,Low,Pass,Manual,0.64,-8.83,3.85,Trend not clean; Near 20-day range edge; Weak volume
+AVGO,2026-12-14,348.12,36493374,326.8,334.46,,62.71,18.14,43,D,Reject,Mixed,Check,Neutral,Borderline,Fail,Manual,1.12,6.53,0.3,Trend not fully clean; Near 20-day range edge; Volume not strong; Slightly extended; Poor estimated R:R
+CSCO,2026-12-14,119.01,31154355,103.74,105.75,,79.78,4.77,40,D,Reject,Mixed,Check,Confirm,High,Fail,Manual,1.24,14.72,0.19,Trend not fully clean; Near 20-day range edge; Chasing risk; Poor estimated R:R
